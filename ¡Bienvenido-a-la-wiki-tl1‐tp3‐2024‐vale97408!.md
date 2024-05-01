@@ -6,7 +6,7 @@
 
 ###  Las wikis se basan en un sistema de páginas interconectadas mediante hipervínculos. Cada página puede contener texto, imágenes, videos, tablas y otros elementos multimedia. Además, las wikis suelen incluir herramientas de seguimiento de cambios, control de versiones y discusión para facilitar la colaboración entre usuarios.
 
-### ** --- ¿Para qué suele usarse?**
+### --- ¿Para qué suele usarse?
 ###  Las wikis de GitHub son una herramienta versátil que puede usarse para diversos propósitos dentro de la plataforma, algunos usos son: 
 
 ###   -Documentación de proyectos:Crear documentación detallada y actualizada sobre proyectos de software, hardware o de cualquier otro índole. Permiten organizar la información de manera clara y accesible para todos los colaboradores, facilitando la comprensión del proyecto y su funcionamiento.
