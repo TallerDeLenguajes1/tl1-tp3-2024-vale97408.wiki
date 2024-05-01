@@ -1,7 +1,6 @@
 # **`` RESPUESTAS- TRABAJO PRÁCTICO NRO 3``**
 
-## _6) ¿Qué es una wiki?¿Para que suele usarse? Investigue, cómo usar la wiki del github. Cargue_
-## _## ## ### en la wiki de su repositorio todas las respuestas._
+## _6) ¿Qué es una wiki?¿Para que suele usarse? Investigue, cómo usar la wiki del github. Cargue en la wiki de su repositorio todas las respuestas._
 
 ###  Una wiki es un sitio web colaborativo que permite a los usuarios crear, editar y compartir contenido de forma sencilla. Su característica principal es que cualquier persona puede acceder y modificar el contenido de la wiki, lo que la convierte en una herramienta ideal para el trabajo en equipo y la creación de conocimiento colectivo.
 
@@ -32,9 +31,7 @@
 
 
 
-##  _ 7) En la Wiki de su repositorio: explique con sus propias palabras cuál es la diferencia entre_
-##  _ memoria dinámica y estática. ¿Cuáles son las características de cada una? ¿En qué casos_
-##  _ se debe usar cada una?_
+##  _ 7) En la Wiki de su repositorio: explique con sus propias palabras cuál es la diferencia entre memoria dinámica y estática. ¿Cuáles son las características de cada una? ¿En qué casos se debe usar cada una?_
 
 ###  **---Diferencia  entre Memoria Dinámica y Memoria Estática**
 
